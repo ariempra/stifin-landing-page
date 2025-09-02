@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STIFIn - Aktivasi Potensi Genetik Anda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blue: '#1E40AF',
+                            navy: '#172554',
+                            accent: '#F59E0B',
+                            light: '#F8FAFC' // Slightly off-white for a softer look
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #0c1a4d 0%, #1e40af 100%);
+        }
+        .section-title {
+            @apply text-4xl md:text-5xl font-black text-brand-navy text-center;
+        }
+        .section-subtitle {
+            @apply max-w-3xl mx-auto text-center text-lg text-slate-600 mt-4;
+        }
+        .animated-section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .animated-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-brand-light">
+
+    <!-- Header / Nav -->
+    <nav class="bg-white/80 backdrop-blur-lg sticky top-0 z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-brand-navy">
+                STIFIn<span class="text-brand-accent">.</span>
+            </div>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#keunggulan" class="text-slate-600 hover:text-brand-blue font-semibold">Keunggulan</a>
+                <a href="#manfaat" class="text-slate-600 hover:text-brand-blue font-semibold">Manfaat</a>
+                <a href="#harga" class="text-slate-600 hover:text-brand-blue font-semibold">Paket</a>
+                <a href="#kontak" class="bg-brand-accent text-white font-bold py-2 px-6 rounded-full hover:bg-amber-500 transition-colors">Hubungi Kami</a>
+            </div>
+            <div class="md:hidden">
+                <button class="text-brand-navy">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-gradient text-white relative overflow-hidden">
+        <div class="container mx-auto px-6 py-24 md:py-32 text-center relative z-10">
+            <h1 class="text-4xl md:text-7xl font-black mb-4 leading-tight">Aktivasi Potensi Genetik Anda</h1>
+            <p class="max-w-3xl mx-auto text-lg md:text-xl text-slate-300 mb-10">
+                Buka cetak biru genetik Anda. STIFIn adalah metode ilmiah berbasis sidik jari untuk mengidentifikasi sistem operasi otak, mengarahkan Anda pada jalur kesuksesan yang paling alami.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#harga" class="bg-brand-accent text-white font-bold py-4 px-10 rounded-full text-lg hover:bg-amber-500 transition-transform hover:scale-105 shadow-lg">Lihat Paket Tes</a>
+                <a href="#keunggulan" class="bg-white/20 backdrop-blur-sm text-white font-bold py-4 px-10 rounded-full text-lg hover:bg-white/30 transition-transform hover:scale-105">Pelajari Lebih Lanjut</a>
+            </div>
+        </div>
+        <div class="absolute inset-0 bg-grid-slate-700/20 [mask-image:linear-gradient(to_bottom,white_0,white_50%,transparent_100%)]"></div>
+    </header>
+
+    <main class="container mx-auto px-6">
+
+        <!-- Keunggulan Section -->
+        <section id="keunggulan" class="py-20 animated-section">
+            <h2 class="section-title">Mengapa STIFIn?</h2>
+            <p class="section-subtitle">Tiga pilar fundamental yang menjadikan STIFIn sebagai metode analisis potensi diri paling unggul dan tepercaya.</p>
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-slate-200 transition-transform hover:-translate-y-2">
+                    <div class="flex-shrink-0 w-16 h-16 mb-6 bg-blue-100 rounded-full flex items-center justify-center"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" /></svg></div>
+                    <h3 class="text-2xl font-bold text-brand-navy mb-3">Simple</h3>
+                    <p class="text-slate-600">Hanya 5 Mesin Kecerdasan. Mudah dipahami, fokus pada satu kekuatan utama untuk hasil yang maksimal dan terarah.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-slate-200 transition-transform hover:-translate-y-2">
+                    <div class="flex-shrink-0 w-16 h-16 mb-6 bg-blue-100 rounded-full flex items-center justify-center"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg></div>
+                    <h3 class="text-2xl font-bold text-brand-navy mb-3">Akurat</h3>
+                    <p class="text-slate-600">Akurasi hingga 95% berdasarkan riset. Memetakan sistem operasi otak (genetik), bukan sekadar tes psikologi biasa.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-slate-200 transition-transform hover:-translate-y-2">
+                    <div class="flex-shrink-0 w-16 h-16 mb-6 bg-blue-100 rounded-full flex items-center justify-center"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" /></svg></div>
+                    <h3 class="text-2xl font-bold text-brand-navy mb-3">Aplikatif</h3>
+                    <p class="text-slate-600">Dapat diterapkan langsung di berbagai aspek kehidupan: karir, bisnis, parenting, pendidikan, dan hubungan personal.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hasil Tes Infographic Section -->
+        <section id="hasil" class="py-20 bg-white rounded-2xl shadow-xl overflow-hidden animated-section">
+             <div class="container mx-auto px-6">
+                <h2 class="section-title">Cetak Biru Genetik Anda: 5 Mesin Kecerdasan</h2>
+                <p class="section-subtitle">Tes STIFIn mengidentifikasi belahan otak dominan yang menjadi sistem operasi Anda, menentukan cara Anda berpikir, merasa, dan bertindak secara alami.</p>
+                
+                <div class="mt-16 max-w-4xl mx-auto">
+                    <!-- Mobile & Desktop Grid -->
+                    <div class="grid grid-cols-2 gap-x-4 gap-y-12">
+                        <!-- Thinking -->
+                        <div class="flex flex-col items-center text-center">
+                             <h5 class="font-semibold text-slate-500 text-sm mb-2">NEOKORTEK KIRI</h5>
+                             <div class="flex items-center gap-x-3">
+                                <div class="w-16 h-16 bg-slate-800 rounded-lg flex justify-center items-center text-white font-black text-3xl flex-shrink-0">T</div>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-md text-slate-800">THINKING</h4>
+                                    <p class="text-xs text-slate-500">ANALITIS, PANDAI</p>
+                                    <div class="flex gap-x-1 mt-1">
+                                        <span class="bg-slate-200 text-slate-700 text-xs font-semibold px-2 py-0.5 rounded">Ti</span>
+                                        <span class="bg-slate-200 text-slate-700 text-xs font-semibold px-2 py-0.5 rounded">Te</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Intuiting -->
+                        <div class="flex flex-col items-center text-center">
+                             <h5 class="font-semibold text-slate-500 text-sm mb-2">NEOKORTEK KANAN</h5>
+                             <div class="flex items-center gap-x-3">
+                                <div class="text-right">
+                                    <h4 class="font-bold text-md text-blue-700">INTUITING</h4>
+                                    <p class="text-xs text-slate-500">KREATIF, INOVATIF</p>
+                                    <div class="flex gap-x-1 mt-1 justify-end">
+                                        <span class="bg-blue-200 text-blue-800 text-xs font-semibold px-2 py-0.5 rounded">Ii</span>
+                                        <span class="bg-blue-200 text-blue-800 text-xs font-semibold px-2 py-0.5 rounded">Ie</span>
+                                    </div>
+                                </div>
+                                <div class="w-16 h-16 bg-blue-600 rounded-lg flex justify-center items-center text-white font-black text-3xl flex-shrink-0">I</div>
+                            </div>
+                        </div>
+                        <!-- Sensing -->
+                        <div class="flex flex-col items-center text-center">
+                             <div class="flex items-center gap-x-3">
+                                <div class="w-16 h-16 bg-red-600 rounded-lg flex justify-center items-center text-white font-black text-3xl flex-shrink-0">S</div>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-md text-red-700">SENSING</h4>
+                                    <p class="text-xs text-slate-500">MEMORI, RAJIN</p>
+                                    <div class="flex gap-x-1 mt-1">
+                                        <span class="bg-red-200 text-red-800 text-xs font-semibold px-2 py-0.5 rounded">Si</span>
+                                        <span class="bg-red-200 text-red-800 text-xs font-semibold px-2 py-0.5 rounded">Se</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <h5 class="font-semibold text-slate-500 text-sm mt-2">LIMBIK KIRI</h5>
+                        </div>
+                         <!-- Feeling -->
+                         <div class="flex flex-col items-center text-center">
+                            <div class="flex items-center gap-x-3">
+                                <div class="text-right">
+                                    <h4 class="font-bold text-md text-green-700">FEELING</h4>
+                                    <p class="text-xs text-slate-500">EMOSI, HUBUNGAN</p>
+                                    <div class="flex gap-x-1 mt-1 justify-end">
+                                        <span class="bg-green-200 text-green-800 text-xs font-semibold px-2 py-0.5 rounded">Fi</span>
+                                        <span class="bg-green-200 text-green-800 text-xs font-semibold px-2 py-0.5 rounded">Fe</span>
+                                    </div>
+                                </div>
+                                <div class="w-16 h-16 bg-green-600 rounded-lg flex justify-center items-center text-white font-black text-3xl flex-shrink-0">F</div>
+                            </div>
+                            <h5 class="font-semibold text-slate-500 text-sm mt-2">LIMBIK KANAN</h5>
+                        </div>
+                         <!-- Instinct -->
+                        <div class="col-span-2 flex flex-col items-center mt-8">
+                             <div class="flex items-center gap-x-3">
+                                <div class="w-16 h-16 bg-amber-400 rounded-lg flex justify-center items-center text-slate-800 font-black text-3xl flex-shrink-0">In</div>
+                                <div>
+                                    <h4 class="font-bold text-md text-amber-600">INSTING</h4>
+                                    <p class="text-xs text-slate-500">NALURI, SERBABISA</p>
+                                </div>
+                            </div>
+                            <h5 class="font-semibold text-slate-500 text-sm mt-2">MIDBRAIN / HINDBRAIN</h5>
+                        </div>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+
+        <!-- Manfaat Section -->
+        <section id="manfaat" class="py-20 animated-section">
+            <h2 class="section-title">Aplikasi Praktis dalam Kehidupan</h2>
+            <p class="section-subtitle">Dari ruang direksi hingga ruang keluarga, STIFIn memberikan peta jalan untuk keputusan yang lebih baik.</p>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-12">
+                <div class="bg-white p-6 rounded-lg text-center flex flex-col items-center"><div class="bg-blue-100 p-3 rounded-full mb-4"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path d="M12 14l9-5-9-5-9 5 9 5z" /><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" /><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222 4 2.222V20M12 14.75L5.75 11 12 7.25 18.25 11 12 14.75z" /></svg></div><p class="font-semibold text-slate-800">Pilih Jurusan & Sekolah</p></div>
+                <div class="bg-white p-6 rounded-lg text-center flex flex-col items-center"><div class="bg-blue-100 p-3 rounded-full mb-4"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg></div><p class="font-semibold text-slate-800">Rancang Profesi & Karir</p></div>
+                <div class="bg-white p-6 rounded-lg text-center flex flex-col items-center"><div class="bg-blue-100 p-3 rounded-full mb-4"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg></div><p class="font-semibold text-slate-800">Temukan Pasangan Ideal</p></div>
+                <div class="bg-white p-6 rounded-lg text-center flex flex-col items-center"><div class="bg-blue-100 p-3 rounded-full mb-4"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m-7.5-2.28a4.5 4.5 0 00-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 001.13-1.897M16.863 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L6.832 19.82a4.5 4.5 0 01-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 011.13-1.897L16.863 4.487z" /></svg></div><p class="font-semibold text-slate-800">Ketahui Pola Belajar Efektif</p></div>
+                <div class="bg-white p-6 rounded-lg text-center flex flex-col items-center"><div class="bg-blue-100 p-3 rounded-full mb-4"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg></div><p class="font-semibold text-slate-800">Terapkan Pola Asuh Tepat</p></div>
+                <div class="bg-white p-6 rounded-lg text-center flex flex-col items-center"><div class="bg-blue-100 p-3 rounded-full mb-4"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75" /></svg></div><p class="font-semibold text-slate-800">Pahami Kelebihan & Kekurangan</p></div>
+                <div class="bg-white p-6 rounded-lg text-center flex flex-col items-center"><div class="bg-blue-100 p-3 rounded-full mb-4"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 3h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15A2.25 2.25 0 002.25 6.75v10.5A2.25 2.25 0 004.5 19.5z" /></svg></div><p class="font-semibold text-slate-800">Kenali Kepribadian Diri</p></div>
+                <div class="bg-white p-6 rounded-lg text-center flex flex-col items-center"><div class="bg-blue-100 p-3 rounded-full mb-4"><svg class="w-8 h-8 text-brand-blue" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.63 2.25a14.98 14.98 0 00-5.84 7.38m5.84 2.58a14.98 14.98 0 00-6.16 12.12A14.98 14.98 0 0015.59 14.37z" /></svg></div><p class="font-semibold text-slate-800">Optimalkan Dinamika Tim</p></div>
+            </div>
+        </section>
+
+        <!-- Price List Section -->
+        <section id="harga" class="py-20 animated-section">
+            <h2 class="section-title">Investasi Untuk Masa Depan Anda</h2>
+            <p class="section-subtitle">Pilih paket yang paling sesuai dengan kebutuhan Anda. Cukup sekali tes untuk seumur hidup.</p>
+            <div class="grid lg:grid-cols-3 gap-8 mt-12">
+                <div class="price-card bg-white rounded-xl shadow-lg border border-slate-200 p-8 flex flex-col">
+                    <h3 class="text-xl font-bold text-brand-navy">PERSONAL</h3>
+                    <p class="text-slate-500 mb-6">1 - 2 Orang</p>
+                    <p class="text-5xl font-black text-brand-navy mb-2">Rp 750.000<span class="text-lg font-semibold text-slate-500">/org</span></p>
+                    <hr class="my-6"/>
+                    <ul class="space-y-4 text-slate-600 mb-8 flex-grow">
+                        <li class="flex items-start"><svg class="w-5 h-5 text-brand-accent mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg><span>Tes STIFIn Individual</span></li>
+                        <li class="flex items-start"><svg class="w-5 h-5 text-brand-accent mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg><span>Sertifikat Resmi</span></li>
+                        <li class="flex items-start"><svg class="w-5 h-5 text-brand-accent mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg><span>Sesi Konsultasi Personal</span></li>
+                        <li class="flex items-start"><svg class="w-5 h-5 text-brand-accent mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg><span>E-Book 9 Personaliti Genetik</span></li>
+                    </ul>
+                    <a href="#kontak" class="w-full text-center bg-slate-200 text-brand-navy font-bold py-3 px-6 rounded-lg hover:bg-slate-300 transition-colors">Daftar Sekarang</a>
+                </div>
+
+                <div class="price-card bg-white rounded-xl shadow-lg border-2 border-brand-accent relative p-8 flex flex-col">
+                    <p class="absolute top-0 -translate-y-1/2 bg-brand-accent text-white px-4 py-1 rounded-full font-semibold text-sm">Paling Populer</p>
+                    <h3 class="text-xl font-bold text-brand-navy">KELOMPOK</h3>
+                    <p class="text-slate-500 mb-6">Min. 3 Orang</p>
+                    <p class="text-5xl font-black text-brand-navy mb-2">Rp 650.000<span class="text-lg font-semibold text-slate-500">/org</span></p>
+                    <hr class="my-6"/>
+                    <ul class="space-y-4 text-slate-600 mb-8 flex-grow">
+                        <li class="flex items-start"><svg class="w-5 h-5 text-brand-accent mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg><span>Semua Fasilitas Paket Personal</span></li>
+                         <li class="flex items-start"><svg class="w-5 h-5 text-brand-accent mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg><span>Sesi Penjelasan Kelompok</span></li>
+                        <li class="flex items-start"><svg class="w-5 h-5 text-brand-accent mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg><span>Harga Lebih Hemat</span></li>
+                    </ul>
+                    <a href="#kontak" class="w-full text-center bg-brand-accent text-white font-bold py-3 px-6 rounded-lg hover:bg-amber-500 transition-colors">Daftar Sekarang</a>
+                </div>
+
+                <div class="price-card bg-white rounded-xl shadow-lg border border-slate-200 p-8 flex flex-col">
+                    <h3 class="text-xl font-bold text-brand-navy">INSTANSI</h3>
+                    <p class="text-slate-500 mb-6">Sekolah / Perusahaan (20+ Org)</p>
+                    <p class="text-4xl font-black text-brand-navy mb-2">Harga Spesial</p>
+                    <hr class="my-6"/>
+                     <ul class="space-y-4 text-slate-600 mb-8 flex-grow">
+                        <li class="flex items-start"><svg class="w-5 h-5 text-brand-accent mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg><span>Semua Fasilitas Paket Kelompok</span></li>
+                         <li class="flex items-start"><svg class="w-5 h-5 text-brand-accent mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg><span>Sesi Workshop Dinamika Tim</span></li>
+                        <li class="flex items-start"><svg class="w-5 h-5 text-brand-accent mr-2 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg><span>Laporan Ringkas Peta Potensi Tim</span></li>
+                    </ul>
+                     <a href="#kontak" class="w-full text-center bg-slate-200 text-brand-navy font-bold py-3 px-6 rounded-lg hover:bg-slate-300 transition-colors">Hubungi Kami</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimoni Section -->
+        <section class="py-20 animated-section">
+            <h2 class="section-title">Dipercaya Para Ahli & Tokoh Publik</h2>
+            <p class="section-subtitle">Mereka telah menemukan 'karpet merah' dan mengoptimalkan potensi mereka melalui STIFIn.</p>
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+                <div class="testimonial-card bg-white p-8 rounded-xl shadow-lg border border-slate-200">
+                    <svg class="w-12 h-12 text-brand-accent/30 mb-4" viewBox="0 0 44 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16.4532 0.449219L0.246094 33.5625H10.6387L18.7403 17.5898L21.4122 12.5586L16.4532 0.449219ZM40.0313 0.449219L23.8243 33.5625H34.2169L42.3184 17.5898L44 12.5586L40.0313 0.449219Z" fill="currentColor"/></svg>
+                    <p class="text-slate-700 text-lg mb-6">"Hasil tes STIFIn ini sangat cocok dengan saya. Penjelasannya sangat ilmiah, detail, dan praktis. Tes ini sangat penting dilakukan sedini mungkin agar kita sebagai orang tua tidak salah dalam mengarahkan anak."</p>
+                    <div class="flex items-center">
+                        <div class="w-14 h-14 rounded-full mr-4 border-2 border-brand-accent p-1 bg-brand-navy flex items-center justify-center flex-shrink-0">
+                            <span class="text-white font-bold text-xl">PK</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-navy">Prof. Dr. Kuswandi, S.U.</p>
+                            <p class="text-sm text-slate-500">Guru Besar UGM, Pakar Genetika</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="testimonial-card bg-white p-8 rounded-xl shadow-lg border border-slate-200">
+                    <svg class="w-12 h-12 text-brand-accent/30 mb-4" viewBox="0 0 44 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16.4532 0.449219L0.246094 33.5625H10.6387L18.7403 17.5898L21.4122 12.5586L16.4532 0.449219ZM40.0313 0.449219L23.8243 33.5625H34.2169L42.3184 17.5898L44 12.5586L40.0313 0.449219Z" fill="currentColor"/></svg>
+                    <p class="text-slate-700 text-lg mb-6">"Untuk membangun Personal Brand, STIFIn membantu mengidentifikasi Brand DNA Anda. Jelas akan membuat tampilan Logo, Packaging, Iklan Anda akan berkarakter."</p>
+                    <div class="flex items-center">
+                        <div class="w-14 h-14 rounded-full mr-4 border-2 border-brand-accent p-1 bg-brand-navy flex items-center justify-center flex-shrink-0">
+                            <span class="text-white font-bold text-xl">SP</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-navy">Subiakto Priosoedarsono</p>
+                            <p class="text-sm text-slate-500">Pakar Branding</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="testimonial-card bg-white p-8 rounded-xl shadow-lg border border-slate-200">
+                    <svg class="w-12 h-12 text-brand-accent/30 mb-4" viewBox="0 0 44 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16.4532 0.449219L0.246094 33.5625H10.6387L18.7403 17.5898L21.4122 12.5586L16.4532 0.449219ZM40.0313 0.449219L23.8243 33.5625H34.2169L42.3184 17.5898L44 12.5586L40.0313 0.449219Z" fill="currentColor"/></svg>
+                    <p class="text-slate-700 text-lg mb-6">"I recommended banget untuk semuanya, khususnya untuk anak-anak kita. Aku jadi tau karakter anak-anak aku, dan bagaimana cara berkomunikasi dengan mereka. Cocok dan pas banget."</p>
+                    <div class="flex items-center">
+                        <div class="w-14 h-14 rounded-full mr-4 border-2 border-brand-accent p-1 bg-brand-navy flex items-center justify-center flex-shrink-0">
+                            <span class="text-white font-bold text-xl">MG</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-navy">Melly Goeslaw</p>
+                            <p class="text-sm text-slate-500">Penyanyi dan Penulis Lagu</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="testimonial-card bg-white p-8 rounded-xl shadow-lg border border-slate-200">
+                    <svg class="w-12 h-12 text-brand-accent/30 mb-4" viewBox="0 0 44 34" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16.4532 0.449219L0.246094 33.5625H10.6387L18.7403 17.5898L21.4122 12.5586L16.4532 0.449219ZM40.0313 0.449219L23.8243 33.5625H34.2169L42.3184 17.5898L44 12.5586L40.0313 0.449219Z" fill="currentColor"/></svg>
+                    <p class="text-slate-700 text-lg mb-6">"Mengetahui potensi anak sejak dini merupakan sebuah keharusan. Dengan analisis sidik jari ini, semakin membuka pikiran kita bahwa setiap anak dilahirkan dengan kecerdasan dan potensinya masing-masing."</p>
+                    <div class="flex items-center">
+                        <div class="w-14 h-14 rounded-full mr-4 border-2 border-brand-accent p-1 bg-brand-navy flex items-center justify-center flex-shrink-0">
+                            <span class="text-white font-bold text-xl">AR</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-navy">Prof. Dr. Arief Rahman, M.Pd</p>
+                            <p class="text-sm text-slate-500">Praktisi Pendidikan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Kontak Section -->
+    <section id="kontak" class="hero-gradient text-white">
+         <div class="container mx-auto px-6 py-20 text-center">
+            <h2 class="text-4xl md:text-5xl font-black mb-4">Siap Memulai Perjalanan Anda?</h2>
+            <p class="max-w-2xl mx-auto text-lg text-slate-300 mb-10">
+                Hubungi promotor kami yang tersertifikasi untuk menjadwalkan tes dan konsultasi personal Anda.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-6 md:space-y-0 md:space-x-10">
+                 <div class="text-center">
+                     <h3 class="font-bold text-lg mb-1">Email Kami</h3>
+                     <a href="mailto:arie.mpra@gmail.com" class="text-lg text-brand-accent font-semibold flex items-center hover:text-amber-300">
+                        <svg class="w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path d="M3 4a2 2 0 00-2 2v1.161l8.441 4.221a1.25 1.25 0 001.118 0L19 7.162V6a2 2 0 00-2-2H3z" /><path d="M19 8.839l-7.77 3.885a2.75 2.75 0 01-2.46 0L1 8.839V14a2 2 0 002 2h14a2 2 0 002-2V8.839z" /></svg>
+                        arie.mpra@gmail.com
+                    </a>
+                 </div>
+                <div class="text-center">
+                     <h3 class="font-bold text-lg mb-1">Telepon / WhatsApp</h3>
+                     <a href="https://wa.me/6281318310354" class="text-lg text-brand-accent font-semibold flex items-center hover:text-amber-300">
+                        <svg class="w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M2 3.5A1.5 1.5 0 013.5 2h1.148a1.5 1.5 0 011.465 1.175l.716 3.223a1.5 1.5 0 01-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.542 11.542 0 006.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 011.767-1.052l3.223.716A1.5 1.5 0 0118 15.352V16.5a1.5 1.5 0 01-1.5 1.5h-1.528a13 13 0 01-12.472-12.472V3.5z" clip-rule="evenodd" /></svg>
+                        +62 813-1831-0354
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-navy text-white">
+        <div class="container mx-auto px-6 py-8 text-center text-slate-400">
+            <p>&copy; 2025 STIFIn Official. All Rights Reserved.</p>
+             <p class="text-xs mt-2 opacity-70">Desain landing page ini merupakan interpretasi profesional berdasarkan materi promosi STIFIn.</p>
+        </div>
+    </footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const sections = document.querySelectorAll('.animated-section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    });
+</script>
+</body>
+</html>
